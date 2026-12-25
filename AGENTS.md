@@ -55,7 +55,7 @@ Every tracked top-level folder whose name does not start with a dot gets one lin
 
 One line per validation or test command and per CI workflow the repository runs. A change that adds, removes or renames a command or workflow, or changes what it validates or tests, adds, removes or rewrites its line in the same change.
 
-- `ci` (shared, `v1`): runs repository hygiene and the configured CI parts and reports the one required check `ci / verdict`
+- `ci` (shared, `v1`): runs repository hygiene and the configured CI parts, including `fs25-verify` on the shipped mod files, and reports the one required check `ci / verdict`
 - `automation` (shared, `v1`): runs the configured parts that write, including Dependabot auto-merge, additions, full recording and issue-title normalisation
 - `release` (shared, `v1`): runs the configured release part on a pushed tag or a start by hand and publishes nothing without release configuration
 
